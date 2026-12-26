@@ -26,7 +26,6 @@ mod/SlenderCoop/        the mod, as it ends up in ue4ss/Mods
     story/              story sync; chapters.lua holds the data of each chapter
     dev/                state dumps and the profiler
 native/                 source of coop_native.dll
-installer/              the scripts that players run
 tools/package.py        builds the release zip
 ```
 
@@ -41,15 +40,15 @@ pip install ziglang
 LUA=/path/to/lua-5.4 sh native/build.sh
 ```
 
-To build the release zip, download `UE4SS_v4.0.0.zip` from the UE4SS releases and run:
+To build the release zip, run:
 
 ```sh
-python tools/package.py UE4SS_v4.0.0.zip
+python tools/package.py
 ```
 
 ## Test
 
-Run `INSTALL.cmd` from a release once, then replace `ue4ss/Mods/SlenderCoop` in the game folder (`SlenderTheArrival/Binaries/Win64`) with your version.
+Install UE4SS as described in the [README](README.md), then copy `mod/SlenderCoop` into `ue4ss/Mods`.
 
 - Logs are in `ue4ss/Mods/SlenderCoop/logs`. Press **F8** in the game to write the current state to the log.
 - Test with at least two players, and try everything as host and as client. Most bugs only show up on one side.

@@ -4,13 +4,11 @@ Play the full story of **Slender: The Arrival** in co-op, with up to 4 players.
 
 ## Install
 
-You need the Steam version of the game. Every player has to install the mod.
+You need the Steam version of the game. Every player has to do this.
 
-1. Download `SlenderCoop-1.0.0.zip` from the [latest release](https://github.com/misterbubb/SlenderCo-op/releases/latest).
-2. Close the game and extract the whole zip.
-3. Run `INSTALL.cmd`. It finds the game by itself.
-
-If Windows shows a warning, click **More info**, then **Run anyway**.
+1. **Open the game folder.** In Steam, right-click the game, choose **Manage > Browse local files**, then open `SlenderTheArrival\Binaries\Win64`.
+2. **Install UE4SS.** Download [`UE4SS_v4.0.0.zip`](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/UE4SS_v4.0.0.zip) and extract it there. You should now see `dwmapi.dll` and a `ue4ss` folder next to the game's exe.
+3. **Install the mod.** Download `SlenderCoop-1.0.0.zip` from the [latest release](https://github.com/misterbubb/SlenderCo-op/releases/latest) and extract it into `ue4ss\Mods`. You should now have `ue4ss\Mods\SlenderCoop`.
 
 ## Play
 
@@ -27,13 +25,11 @@ Stuck or lost? Pause and choose **Co-op > Go to** your friend.
 
 ## Update or uninstall
 
-To update, run `INSTALL.cmd` from the new version. To remove the mod, run `UNINSTALL.cmd`.
+Delete `ue4ss\Mods\SlenderCoop`. To update, extract the new version in its place.
 
 ## Something broken?
 
-Run `COLLECT_LOGS.cmd` and attach the zip from your desktop to a
-[new issue](https://github.com/misterbubb/SlenderCo-op/issues/new). Say which chapter it was and what happened.
-Issues are public, and the logs contain Steam names and your Windows user name.
+Open a [new issue](https://github.com/misterbubb/SlenderCo-op/issues/new), say which chapter it was and what happened, and attach the newest file from `ue4ss\Mods\SlenderCoop\logs`. Issues are public, and the logs contain Steam names and any IP address you joined.
 
 ---
 
