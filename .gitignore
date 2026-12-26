@@ -1,0 +1,10 @@
+# build output
+dist/
+*.dll
+*.lib
+*.pdb
+__pycache__/
+
+# written by the mod at runtime
+*.log
+menu_settings.lua
